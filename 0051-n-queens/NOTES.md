@@ -1,0 +1,3 @@
+-> create the board 2-d grid.
+-> Initialize 3 unordered_sets for diagonal, anti-diagonal, and cols to keep track of the queen placement conflict.
+-> make a createBoard
