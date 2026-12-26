@@ -1,26 +1,14 @@
-<h2><a href="https://leetcode.com/problems/n-queens-ii">52. N-Queens II</a></h2><h3>Hard</h3><hr><p>The <strong>n-queens</strong> puzzle is the problem of placing <code>n</code> queens on an <code>n x n</code> chessboard such that no two queens attack each other.</p>
+# 52. N-Queens II
 
-<p>Given an integer <code>n</code>, return <em>the number of distinct solutions to the&nbsp;<strong>n-queens puzzle</strong></em>.</p>
+[View on LeetCode](https://leetcode.com/problems/n-queens-ii/)
 
-<p>&nbsp;</p>
-<p><strong class="example">Example 1:</strong></p>
-<img alt="" src="https://assets.leetcode.com/uploads/2020/11/13/queens.jpg" style="width: 600px; height: 268px;" />
-<pre>
-<strong>Input:</strong> n = 4
-<strong>Output:</strong> 2
-<strong>Explanation:</strong> There are two distinct solutions to the 4-queens puzzle as shown.
-</pre>
+- **Difficulty:** Hard
+- **Topics:** Backtracking, Algorithm X
 
-<p><strong class="example">Example 2:</strong></p>
+## My solutions
 
-<pre>
-<strong>Input:</strong> n = 1
-<strong>Output:</strong> 1
-</pre>
+| Language | Runtime | Memory | Solved | File |
+|---|---|---|---|---|
+| C++ | 9 ms (beats 7.11%) | 9.7 MB (beats 6.02%) | 2026-12-26 | [n-queens-ii.cpp](n-queens-ii.cpp) |
 
-<p>&nbsp;</p>
-<p><strong>Constraints:</strong></p>
-
-<ul>
-	<li><code>1 &lt;= n &lt;= 9</code></li>
-</ul>
+Pushed with [Prepton by PrepAce](https://prepace.in/learn).
