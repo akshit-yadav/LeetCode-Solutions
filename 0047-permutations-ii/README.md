@@ -1,27 +1,14 @@
-<h2><a href="https://leetcode.com/problems/permutations-ii">47. Permutations II</a></h2><h3>Medium</h3><hr><p>Given a collection of numbers, <code>nums</code>,&nbsp;that might contain duplicates, return <em>all possible unique permutations <strong>in any order</strong>.</em></p>
+# 47. Permutations II
 
-<p>&nbsp;</p>
-<p><strong class="example">Example 1:</strong></p>
+[View on LeetCode](https://leetcode.com/problems/permutations-ii/)
 
-<pre>
-<strong>Input:</strong> nums = [1,1,2]
-<strong>Output:</strong>
-[[1,1,2],
- [1,2,1],
- [2,1,1]]
-</pre>
+- **Difficulty:** Medium
+- **Topics:** Array, Backtracking, Sorting
 
-<p><strong class="example">Example 2:</strong></p>
+## My solutions
 
-<pre>
-<strong>Input:</strong> nums = [1,2,3]
-<strong>Output:</strong> [[1,2,3],[1,3,2],[2,1,3],[2,3,1],[3,1,2],[3,2,1]]
-</pre>
+| Language | Runtime | Memory | Solved | File |
+|---|---|---|---|---|
+| C++ | 0 ms (beats 100%) | 11.5 MB (beats 68.63%) | 2026-12-23 | [permutations-ii.cpp](permutations-ii.cpp) |
 
-<p>&nbsp;</p>
-<p><strong>Constraints:</strong></p>
-
-<ul>
-	<li><code>1 &lt;= nums.length &lt;= 8</code></li>
-	<li><code>-10 &lt;= nums[i] &lt;= 10</code></li>
-</ul>
+Pushed with [Prepton by PrepAce](https://prepace.in/learn).
